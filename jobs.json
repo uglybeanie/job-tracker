@@ -20,12 +20,12 @@
   "location": "Enid, Garfield County",
   "remote": true,
   "salary": "$44,000-$44,000",
-  "posted": "2026-10-14",
-  "link": "Open posting",
+  "posted": "2026-12-05",
+  "link": "https://www.adzuna.com/land/ad/5990838656?se=CjlEnv_w8RGabpX_D-uAOA&utm_medium=api&utm_source=01e03545&v=463E3FAE69EB1DAAB74C80BA5F3DAC5F92011DD6",
   "source": "Adzuna",
-  "score": 77,
+  "score": 82,
   "firstSeen": "2026-10-28",
-  "lastSeen": "2026-10-28"
+  "lastSeen": "2026-12-05"
  },
  {
   "id": "faed5e64a495",
@@ -132,12 +132,12 @@
   "location": "Oklahoma City, Oklahoma County",
   "remote": true,
   "salary": "$44,000-$44,000",
-  "posted": "2026-10-29",
-  "link": "Open posting",
+  "posted": "2026-12-05",
+  "link": "https://www.adzuna.com/land/ad/5990889707?se=CjlEnv_w8RGabpX_D-uAOA&utm_medium=api&utm_source=01e03545&v=4195A09266B23CD0C4A6C9E69296DBEDBD0A2DB6",
   "source": "Adzuna",
-  "score": 77,
+  "score": 82,
   "firstSeen": "2026-10-31",
-  "lastSeen": "2026-11-07"
+  "lastSeen": "2026-12-05"
  },
  {
   "id": "a7df264e76b5",
@@ -146,12 +146,12 @@
   "location": "Lawton, Comanche County",
   "remote": true,
   "salary": "$44,000-$44,000",
-  "posted": "2026-10-29",
-  "link": "Open posting",
+  "posted": "2026-12-05",
+  "link": "https://www.adzuna.com/land/ad/5991097154?se=CjlEnv_w8RGabpX_D-uAOA&utm_medium=api&utm_source=01e03545&v=51BB4695C622504F2217DEDD352388311C22B8E3",
   "source": "Adzuna",
-  "score": 77,
+  "score": 82,
   "firstSeen": "2026-10-31",
-  "lastSeen": "2026-11-07"
+  "lastSeen": "2026-12-05"
  },
  {
   "id": "6cd690215cb3",
@@ -306,5 +306,47 @@
   "score": 50,
   "firstSeen": "2026-11-24",
   "lastSeen": "2026-11-29"
+ },
+ {
+  "id": "6e3bcf0f8541",
+  "title": "Youth Field Organizer (Remote in Oklahoma)",
+  "org": "The Company Rescue",
+  "location": "Tulsa, Tulsa County",
+  "remote": true,
+  "salary": "$44,000-$44,000",
+  "posted": "2026-12-05",
+  "link": "https://www.adzuna.com/land/ad/5991191339?se=CjlEnv_w8RGabpX_D-uAOA&utm_medium=api&utm_source=01e03545&v=CBB23DBD29739B19D196F700B0465DCF06BE7401",
+  "source": "Adzuna",
+  "score": 82,
+  "firstSeen": "2026-12-05",
+  "lastSeen": "2026-12-05"
+ },
+ {
+  "id": "1cf75f93185b",
+  "title": "Therapist/Social Worker - Clinical High Risk Psychosis Outreach Coordinator",
+  "org": "Seven Counties Services",
+  "location": "Louisville, Jefferson County",
+  "remote": false,
+  "salary": "$65,403-$65,403",
+  "posted": "2026-12-04",
+  "link": "https://www.adzuna.com/details/5989529916?utm_medium=api&utm_source=01e03545",
+  "source": "Adzuna",
+  "score": 80,
+  "firstSeen": "2026-12-05",
+  "lastSeen": "2026-12-05"
+ },
+ {
+  "id": "34d94feeb24e",
+  "title": "Video Editor (Social Media & Podcast)",
+  "org": "goLance",
+  "location": "Dover, Kent County",
+  "remote": true,
+  "salary": "$65,763-$65,763",
+  "posted": "2026-12-01",
+  "link": "https://www.adzuna.com/details/5984677482?utm_medium=api&utm_source=01e03545",
+  "source": "Adzuna",
+  "score": 40,
+  "firstSeen": "2026-12-05",
+  "lastSeen": "2026-12-05"
  }
 ]
