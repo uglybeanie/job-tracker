@@ -329,11 +329,11 @@
   "remote": false,
   "salary": "$65,403-$65,403",
   "posted": "2026-12-04",
-  "link": "Open posting",
+  "link": "https://www.adzuna.com/details/5989529916?utm_medium=api&utm_source=01e03545",
   "source": "Adzuna",
   "score": 75,
   "firstSeen": "2026-12-05",
-  "lastSeen": "2026-12-14"
+  "lastSeen": "2026-12-21"
  },
  {
   "id": "34d94feeb24e",
@@ -371,10 +371,24 @@
   "remote": true,
   "salary": "$52,000-$62,000",
   "posted": "2026-12-06",
-  "link": "Open posting",
+  "link": "https://www.adzuna.com/details/5992263121?utm_medium=api&utm_source=01e03545",
   "source": "Adzuna",
   "score": 69,
   "firstSeen": "2026-12-14",
-  "lastSeen": "2026-12-14"
+  "lastSeen": "2026-12-21"
+ },
+ {
+  "id": "e9705ee5e119",
+  "title": "Post Discharge Outreach Coordinator (Remote)",
+  "org": "RHC Group Management",
+  "location": "Westwood, Norfolk County",
+  "remote": true,
+  "salary": "$34,927-$34,927",
+  "posted": "2026-12-20",
+  "link": "https://www.adzuna.com/details/6012135179?utm_medium=api&utm_source=01e03545",
+  "source": "Adzuna",
+  "score": 70,
+  "firstSeen": "2026-12-21",
+  "lastSeen": "2026-12-21"
  }
 ]
